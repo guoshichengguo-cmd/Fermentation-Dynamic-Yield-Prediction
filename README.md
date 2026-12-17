@@ -1,1 +1,0 @@
-# Fermentation-Dynamic-Yield-Prediction
